@@ -4,8 +4,8 @@
   "description": "REST API con Postegres y Express",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --exec ts-node src/index.ts",
-    "build":"tsc ",
+    "dev": "node init && nodemon --exec ts-node src/index.ts",
+    "build": "node init && tsc ",
     "test": "jest --detectOpenHandles",
     "pretest": "ts-node src/data --clear",
     "test:coverage": "npm run pretest && jest --detectOpenHandles --coverage"
